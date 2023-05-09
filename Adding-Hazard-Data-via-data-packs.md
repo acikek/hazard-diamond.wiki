@@ -56,3 +56,27 @@ Below is an example of the Hazard Data for Isopropyl Alcohol which can be found 
 ```
 
 ## Using JSON Hazard Data
+
+### Commands
+
+The `hdiamond` command can display Hazard Data loaded through data packs to players.<br>
+The syntax for the command is as follows:
+- `/hdiamond <targets> id <hazard data id>`
+
+**Example**: `/hdiamond @p id hdiamond:isopropyl_alcohol`
+
+### Hazard Diamond API
+
+You can check if some Hazard Data was loaded through a data pack with `HazardDiamondAPI#hasData(Identifier)` and then retrieve it with `HazardDiamondAPI#getData(Identifier)`. 
+
+> **Warning**: Attempting to retrieve with an invalid `Identifier` will throw an `IllegalStateException`.
+
+#### Example
+
+```java
+var id = new Identifier("hdiamond", "isopropyl_alcohol");
+if (HazardDiamondAPI.hasData(id)) {
+    HazardData data = HazardDataAPI.getData(id);
+    // ...
+}
+```

@@ -20,3 +20,39 @@ Additionally, quadrant keys may be excluded from the `diamond` object to denote 
 | Health Hazard   | `health`     | **0**: `normal`<br>**1**: `minor`<br>**2**: `hazardous`<br>**3**: `extreme`<br>**4**: `deadly`                              |
 | Reactivity      | `reactivity` | **0**: `stable`<br>**1**: `sensitive`<br>**2**: `violent`<br>**3**: `may_detonate`<br>**4**: `readily_detonates`       |
 | Specific Hazard | `specific`   | **0**: `none`<br>**1**: `reacts_with_water`<br>**2**: `oxidizer`<br>**3**: `simple_asphyxiant`<br>**4**: `radioactive` |
+
+#### Pictograms
+
+The `pictograms` array is a simple set of all GHS pictogram IDs to be toggled on in the final screen. A duplicate pictogram ID does not affect the result. Leaving the `pictograms` key out denotes that none of the pictograms should be toggled on.
+
+| Pictogram Name       | Pictogram ID           |
+|----------------------|------------------------|
+| Explosive            | `explosive`            |
+| Flammable            | `flammable`            |
+| Oxidizing            | `oxidizing`            |
+| Compressed Gas       | `compressed_gas`       |
+| Corrosive            | `corrosive`            |
+| Toxic                | `toxic`                |
+| Harmful              | `harmful`              |
+| Health Hazard        | `health_hazard`        |
+| Environmental Hazard | `environmental_hazard` |
+
+### Example
+
+Below is an example of the Hazard Data for Isopropyl Alcohol which can be found in the example data pack:
+```json
+{
+  "diamond": {
+    "fire": 3,
+    "health": 1,
+    "reactivity": 0,
+    "specific": "none"
+  },
+  "pictograms": [
+    "harmful",
+    "flammable"
+  ]
+}
+```
+
+## Using JSON Hazard Data

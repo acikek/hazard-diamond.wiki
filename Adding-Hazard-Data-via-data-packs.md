@@ -1,0 +1,24 @@
+You can create Hazard Data within data pack JSON files and display them to players through a variety of methods.
+
+## JSON Data
+
+### Location
+
+Hazard Data object must be placed in the `hazard_data` folder of the data pack; that is, `root/data/namespace/hazard_data/...`.
+
+### Format
+
+#### Quadrants
+
+The four Hazard quadrants are outlined in the `diamond` object. Each quadrant's key **must** be its lowercase name, but the quadrant's value can be either the numeral (from **0** to **4**) or its own lowercase name.
+
+| Quadrant Name   | Quadrant ID  | Values                                                                                                                 |
+|-----------------|--------------|------------------------------------------------------------------------------------------------------------------------|
+| Fire Hazard     | `fire`       | **0**: `inflammable`<br>**1**: `above_93c`<br>**2**: `below_93c`<br>**3**: `below_37c`<br>**4**: `below_25c`                |
+| Health Hazard   | `health`     | **0**: `normal`<br>**1**: `minor`<br>**2**: `hazardous`<br>**3**: `extreme`<br>**4**: `deadly`                              |
+| Reactivity      | `reactivity` | **0**: `stable`<br>**1**: `sensitive`<br>**2**: `violent`<br>**3**: `may_detonate`<br>**4**: `readily_detonates`       |
+| Specific Hazard | `specific`   | **0**: `none`<br>**1**: `reacts_with_water`<br>**2**: `oxidizer`<br>**3**: `simple_asphyxiant`<br>**4**: `radioactive` |
+
+
+
+

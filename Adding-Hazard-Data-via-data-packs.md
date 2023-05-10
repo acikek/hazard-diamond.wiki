@@ -39,7 +39,7 @@ The `pictograms` array is a simple set of all GHS pictogram IDs to be toggled on
 
 ### Example
 
-Below is an example of the Hazard Data for Isopropyl Alcohol which can be found in the example data pack:
+Below is an example of the Hazard Data for [Isopropyl Alcohol](https://en.wikipedia.org/wiki/Isopropyl_alcohol) which can be found in the example data pack:
 ```json
 {
   "diamond": {

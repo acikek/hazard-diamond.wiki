@@ -16,7 +16,7 @@ Additionally, quadrant keys may be excluded from the `diamond` object to denote 
 
 | Quadrant Name   | Quadrant ID  | Values                                                                                                                 |
 |-----------------|--------------|------------------------------------------------------------------------------------------------------------------------|
-| Fire Hazard     | `fire`       | **0**: `inflammable`<br>**1**: `above_93c`<br>**2**: `below_93c`<br>**3**: `below_37c`<br>**4**: `below_25c`                |
+| Fire Hazard     | `fire`       | **0**: `nonflammable`<br>**1**: `above_93c`<br>**2**: `below_93c`<br>**3**: `below_37c`<br>**4**: `below_25c`                |
 | Health Hazard   | `health`     | **0**: `normal`<br>**1**: `minor`<br>**2**: `hazardous`<br>**3**: `extreme`<br>**4**: `deadly`                              |
 | Reactivity      | `reactivity` | **0**: `stable`<br>**1**: `sensitive`<br>**2**: `violent`<br>**3**: `may_detonate`<br>**4**: `readily_detonates`       |
 | Specific Hazard | `specific`   | **0**: `none`<br>**1**: `reacts_with_water`<br>**2**: `oxidizer`<br>**3**: `simple_asphyxiant`<br>**4**: `radioactive` |
